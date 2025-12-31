@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Best Friend Medhat ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+    font-family:'Poppins',sans-serif;
+    height:100vh;
+    background:radial-gradient(circle at top,#1e272e,#000);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    color:#fff;
+}
+
+canvas{position:fixed;inset:0;z-index:-1}
+
+.card-container{width:430px;height:690px;perspective:2000px}
+.card{
+    width:100%;
+    height:100%;
+    position:relative;
+    transform-style:preserve-3d;
+    transition:transform 1s ease-in-out;
+}
+
+.page{
+    position:absolute;
+    width:100%;
+    height:100%;
+    border-radius:30px;
+    backface-visibility:hidden;
+    padding:40px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    box-shadow:0 30px 80px rgba(0,0,0,.7);
+}
+
+/* pages */
+.front{background:linear-gradient(135deg,#ff7675,#fdcb6e)}
+.p1{background:linear-gradient(135deg,#74b9ff,#0984e3);transform:rotateY(180deg)}
+.p2{background:linear-gradient(135deg,#a29bfe,#6c5ce7);transform:rotateY(180deg)}
+.p3{background:linear-gradient(135deg,#fd79a8,#e84393);transform:rotateY(180deg)}
+.p4{background:linear-gradient(135deg,#55efc4,#00b894);transform:rotateY(180deg)}
+.p5{background:linear-gradient(135deg,#ffeaa7,#fab1a0);transform:rotateY(180deg)}
+.p6{background:linear-gradient(135deg,#81ecec,#00cec9);transform:rotateY(180deg)}
+.p7{background:linear-gradient(135deg,#d63031,#e84393);transform:rotateY(180deg)}
+.back{background:linear-gradient(135deg,#2d3436,#000);transform:rotateY(180deg)}
+
+h1,h2{margin-bottom:15px}
+p{font-size:15.5px;line-height:1.9}
+
+.name{color:#ffeaa7;font-weight:600;font-size:20px}
+
+button{
+    margin-top:25px;
+    padding:14px 34px;
+    border:none;
+    border-radius:40px;
+    background:#000;
+    color:#fff;
+    cursor:pointer;
+    transition:.3s;
+}
+button:hover{transform:scale(1.1)}
+
+.panda{
+    width:90px;height:90px;margin:18px 0;
+    background:url("data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxlbGxpcHNlIGN4PSI1MCIgY3k9IjUwIiByeD0iNDAiIHJ5PSI0MCIgZmlsbD0iI2ZmZiIvPgo8ZWxsaXBzZSBjeD0iMzUiIGN5PSIzNSIgcng9IjE1IiByeT0iMjAiIGZpbGw9IiMwMDAiLz4KPGVsbGlwc2UgY3g9IjY1IiBjeT0iMzUiIHJ4PSIxNSIgcnk9IjIwIiBmaWxsPSIjMDAwIi8+CjxjaXJjbGUgY3g9IjQwIiBjeT0iNDUiIHI9IjUiIGZpbGw9IiMwMDAiLz4KPGNpcmNsZSBjeD0iNjAiIGN5PSI0NSIgcj0iNSIgZmlsbD0iIzAwMCIvPgo8L3N2Zz4=") no-repeat center/contain;
+    animation:panda 2s infinite alternate;
+}
+@keyframes panda{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}
+
+/* states */
+.card.s1{transform:rotateY(180deg)}
+.card.s2{transform:rotateY(360deg)}
+.card.s3{transform:rotateY(540deg)}
+.card.s4{transform:rotateY(720deg)}
+.card.s5{transform:rotateY(900deg)}
+.card.s6{transform:rotateY(1080deg)}
+.card.s7{transform:rotateY(1260deg)}
+.card.s8{transform:rotateY(1440deg)}
+</style>
+</head>
+
+<body>
+
+<canvas id="fireworks"></canvas>
+
+<div class="card-container">
+<div class="card" id="card">
+
+<div class="page front">
+<h1>💖 Happy New Year 💖</h1>
+<div class="panda"></div>
+<p>This whole message is only for  
+<br><span class="name">MEDHAT</span></p>
+<button onclick="go(1)">Open</button>
+</div>
+
+<div class="page p1">
+<h2>Dear <span class="name">Medhat</span> ❤️</h2>
+<div class="panda"></div>
+<p>
+</p>
+<button onclick="go(2)">Next</button>
+</div>
+
+<div class="page p2">
+<h2>Friendship Like Ours 🤝</h2>
+<div class="panda"></div>
+<p>
+
+</p>
+<button onclick="go(3)">Next</button>
+</div>
+
+<div class="page p3">
+<h2>My Heart Says 💭</h2>
+<div class="panda"></div>
+<p>
+Main chahta hoon tum ye jaan lo  
+ke tum meri life me bohot zyada important ho.  
+Tumhari value mere liye words se bahar hai  
+aur ye bond hamesha strong rahega.
+</p>
+<button onclick="go(4)">Next</button>
+</div>
+
+<div class="page p4">
+<h2>My Promise 🤍</h2>
+<div class="panda"></div>
+<p>
+
+Tumhara har pain, har khushi meri bhi hogi.
+</p>
+<button onclick="go(5)">Next</button>
+</div>
+
+<div class="page p5">
+<h2>For Your Future 🌟</h2>
+<div class="panda"></div>
+<p>
+Dua hai ke tumhari life success se bhari ho,  
+tumhare sapne poore hon aur tum hamesha khush raho.  
+Tum best deserve karte ho, Medhat.
+</p>
+<button onclick="go(6)">Next</button>
+</div>
+
+<div class="page p6">
+<h2>Always Remember 💫</h2>
+<div class="panda"></div>
+<p>
+Agar kabhi lage ke koi nahi hai,  
+to bas yaad rakhna ke main hoon.  
+Tumhara dost, tumhara support,  
+hamesha — without conditions.
+</p>
+<button onclick="go(7)">Next</button>
+</div>
+
+<div class="page p7">
+<h2>Forever Friendship ♾️</h2>
+<div class="panda"></div>
+<p>
+Waqt badalta rahega, zindagi aage barhti rahegi,  
+lekin ye dosti hamesha rahegi.  
+I’m proud to call you my freind sa barh kar.
+</p>
+<button onclick="go(8)">Next</button>
+</div>
+
+<div class="page back">
+<h2>From My Heart ❤️</h2>
+<div class="panda"></div>
+<p>
+Happy New Year, Medhat.  
+Thank you for being you.  
+Ye friendship hamesha special rahegi.
+</p>
+<button onclick="go(0)">Restart</button>
+</div>
+
+</div>
+</div>
+
+<script>
+let step=0;
+const card=document.getElementById("card");
+function go(n){step=n;card.className="card s"+n}
+
+/* fireworks */
+const canvas=document.getElementById("fireworks");
+const ctx=canvas.getContext("2d");
+canvas.width=innerWidth;canvas.height=innerHeight;
+let p=[];
+setInterval(()=>{
+    let x=Math.random()*canvas.width,y=Math.random()*canvas.height/2;
+    for(let i=0;i<70;i++)p.push({x,y,vx:(Math.random()-0.5)*6,vy:(Math.random()-0.5)*6,l:90});
+},1200);
+(function anim(){
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    p.forEach((e,i)=>{
+        e.x+=e.vx;e.y+=e.vy;e.l--;
+        ctx.fillStyle=`hsl(${Math.random()*360},100%,60%)`;
+        ctx.fillRect(e.x,e.y,3,3);
+        if(e.l<=0)p.splice(i,1);
+    });
+    requestAnimationFrame(anim);
+})();
+</script>
+
+</body>
+</html>
